@@ -1,0 +1,196 @@
+{
+  "longitude": -119.785108,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/Meraz+Roofing+Inc/data=!4m7!3m6!1s0x8094667ac2f145f5:0x699e56376bc144c7!8m2!3d36.7038165!4d-119.785108!16s%2Fg%2F1tj9tkzj!19sChIJ9UXxwnpmlIARx0TBazdWnmk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "7610615216333735111",
+  "title": "Meraz Roofing Inc",
+  "categories": [
+    "Roofing contractor"
+  ],
+  "category": "Roofing contractor",
+  "address": "2380 E Date Ave, Fresno, CA 93706",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Open 24 hours"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 275-0640",
+  "plus_code": "P637+GX Fresno, California",
+  "review_count": 17,
+  "review_rating": 4.1,
+  "reviews_per_rating": {
+    "1": 3,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 12
+  },
+  "latitude": 36.703816499999995,
+  "longtitude": -119.785108,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjxRw72StR0zGlrAhaTXz_PQUPIQoTZjIMy2Y0ngANafmJY6LK-CBKTHMtkcO6A3V1vl-gvz0Smx4h4NXdZNnrzEhcDx5p7uyhMJb4IIS8JRpqFt63ugyOz1heCvp6pbyyAzQn1XUcJBd8=w408-h389-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x8094667ac2f145f5:0x699e56376bc144c7",
+  "street_view_url": "",
+  "place_id": "ChIJ9UXxwnpmlIARx0TBazdWnmk",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "Meraz Roofing Inc (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "Edison",
+    "street": "2380 E Date Ave",
+    "city": "Fresno",
+    "postal_code": "93706",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Garrett Moore",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKWH0bsz-WoWg4VhWFkOu-A7o-2cxvbqsiaxnbz62mpxk5KFg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Meraz Roofing Inc is fast, reliable, and professional. Quality workmanship, fair pricing, and excellent customer service. Highly recommended.",
+      "Images": null,
+      "When": "7 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WU00zUldjR2haVm5jNFUyTk9TMjlxVURWRUxVRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107384189819754620967/reviews?hl=en-US",
+      "posted_at_unix_micros": 1778737814387157,
+      "updated_at_unix_micros": 1778737832833118,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Meraz Roofing Inc is fast, reliable, and professional. Quality workmanship, fair pricing, and excellent customer service. Highly recommended.",
+      "text_translated": "",
+      "published_at": "2026-05-14T05:50:14.387157Z"
+    },
+    {
+      "Name": "Taylor Hernandez",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXrKln1pva7lWnYWQ0OObyBOE_tKZnnAljL8C9ajw0JvjfD294=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "didn't even let me speak , just hung up on me!!! Don't work will these weird ppl, they don't even have a website , so unprofessional!!",
+      "Images": null,
+      "When": "3 weeks ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201SFQxOXlhRGsyY0RsNE1UaFpaRzVXVmxKYWNFRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/101652009109373486095/reviews?hl=en-US",
+      "posted_at_unix_micros": 1795478662261435,
+      "updated_at_unix_micros": 1795478662261435,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "didn't even let me speak , just hung up on me!!! Don't work will these weird ppl, they don't even have a website , so unprofessional!!",
+      "text_translated": "",
+      "published_at": "2026-11-24T00:04:22.261435Z"
+    },
+    {
+      "Name": "Mai Yang",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVHI1ItQCWF6pxOkwdeLcpCloEip4bCqO7x__vIW6tX9huy_64P=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "They have a good team.  Everyone from the office to the crew members were efficient and effective.  They got the job done quickly.  Their price is very reasonable.  I am an investor and will hire them again.",
+      "Images": null,
+      "When": "8 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRamV6TUx3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101504281958744345198/reviews?hl=en-US",
+      "posted_at_unix_micros": 1518937775271000,
+      "updated_at_unix_micros": 1518937775271000,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "They have a good team.  Everyone from the office to the crew members were efficient and effective.  They got the job done quickly.  Their price is very reasonable.  I am an investor and will hire them again.",
+      "text_translated": "",
+      "published_at": "2018-02-18T07:09:35.271Z"
+    },
+    {
+      "Name": "George Fitzhenry",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWqpdf6dMBqYI8IcE8XlvZYmND6CHpvm2s65xaf3KqW57SC-5ZAAw=s120-c-rp-mo-ba12-br100",
+      "Rating": 4,
+      "Description": "Jorge takes good care of me ,my family and friends. His attention to getting it done right ,is first and formost, before sending you a bill. Thankful for his him and also his honesty.Side note .I recently came to an understanding.  Make sure you have it all in written contract in reference  to the office billing.",
+      "Images": null,
+      "When": "Edited 7 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNvd01hRHBnRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/118323530497295653656/reviews?hl=en-US",
+      "posted_at_unix_micros": 1548861808839494,
+      "updated_at_unix_micros": 1558626146607836,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Jorge takes good care of me ,my family and friends. His attention to getting it done right ,is first and formost, before sending you a bill. Thankful for his him and also his honesty.Side note .I recently came to an understanding.  Make sure you have it all in written contract in reference  to the office billing.",
+      "text_translated": "",
+      "published_at": "2019-01-30T15:23:28.839494Z"
+    },
+    {
+      "Name": "0lga Guerra",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJVF_skhj-twMrAWe25ST-erv6pSb47LIPKFbcFXOjYpaZr5w=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "You need to tell your employees to have patience with people we are human to I'm almost 60 years old and had a question about my roof and one of your employees was every rude,  I've never felt so degrated  and felt so low.  Later on that day I seen that same employee at autozone, yelling and screaming at a employee their who I've known for 8 Years and is every helpfully when I come their. never in my life I've seen such and angry person, you what better reviews you need to tell your employees to develop patience with people and to be nice to people (we are human to)  every disappoint in your business, taken it somewhere  else",
+      "Images": null,
+      "When": "9 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURRcnFuVkZnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/115486175557573781215/reviews?hl=en-US",
+      "posted_at_unix_micros": 1491291647960000,
+      "updated_at_unix_micros": 1491291647960000,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "You need to tell your employees to have patience with people we are human to I'm almost 60 years old and had a question about my roof and one of your employees was every rude,  I've never felt so degrated  and felt so low.  Later on that day I seen that same employee at autozone, yelling and screaming at a employee their who I've known for 8 Years and is every helpfully when I come their. never in my life I've seen such and angry person, you what better reviews you need to tell your employees to develop patience with people and to be nice to people (we are human to)  every disappoint in your business, taken it somewhere  else",
+      "text_translated": "",
+      "published_at": "2017-04-04T07:40:47.96Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
